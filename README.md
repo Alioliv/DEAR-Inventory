@@ -97,11 +97,11 @@ Para encerrar cada servidor, volte ao terminal correspondente e pressione `Ctrl+
 - `back-end/`: API Express, Prisma, migrações e seed.
 - `frontend/`: interface React + Vite.
 - `docs/API.md`: contrato dos endpoints.
-- `docs/DECISOES.md`: decisões e pendências do projeto.
 
 Os READMEs de `back-end/` e `frontend/` contêm detalhes específicos de cada parte.
 
 ## Apresentação e requisitos
 
-- [Apresentação do DEAR Inventory](docs/DEAR_Inventory_Pitch.pdf)
-- [Documento de Requisitos do DEAR Inventory](docs/Documento_de_Requisitos_DEAR_Inventory.pdf)
+- [Apresentação do DEAR Inventory](./docs/apresentacao-dear-inventory.pdf)
+- [Documento de Requisitos do DEAR Inventory](./docs/documento-requisitos-dear-inventory.pdf)
+
